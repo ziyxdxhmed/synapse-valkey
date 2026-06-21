@@ -1,0 +1,20 @@
+{
+  "name": "notification-backend",
+  "version": "1.0.0",
+  "description": "Scalable push notification backend using Express, Socket.io, and Redis Pub/Sub",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "redis": "^4.6.14",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
